@@ -1,0 +1,70 @@
+body {
+	background: var(--colors-blue-950, #202733);
+}
+
+.citations {
+	background: var(--colors-blue-950, #5a6374);
+	width: 30vw;
+	height: 33vh;
+	padding: 12px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	border-radius: 10px;
+	margin: auto;
+	margin-top: 10vw;
+	gap: 20px;
+}
+
+.adviceDay {
+	color: var(--colors-green-300, #53ffaa);
+	font-family: "Manrope";
+	font-weight: 800;
+	font-size: 13px;
+	line-height: 135%;
+	letter-spacing: 4px;
+	text-align: center;
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+}
+
+#citationText {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	font-family: "Manrope";
+	font-weight: 800;
+	font-size: 24px;
+	line-height: 135%;
+	letter-spacing: -0.3px;
+	text-align: center;
+}
+
+.Rectangle {
+	height: 2px;
+	width: 40%;
+	background: var(--colors-blue-600, #4f5d74);
+}
+
+.btn {
+	background: var(--colors-green-300, #53ffaa);
+	border: none;
+	padding: 20px;
+	border-radius: 999px;
+	position: absolute;
+	top: 25vw;
+	left: 48vw;
+}
+
+.bas {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 20px;
+	gap: 10px;
+}
